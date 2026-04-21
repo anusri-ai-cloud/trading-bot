@@ -1,0 +1,4 @@
+2026-04-21 13:11:14,414 - INFO - REQUEST: BTCUSDT BUY MARKET 0.001 None
+2026-04-21 13:11:14,414 - INFO - RESPONSE: {'orderId': 6820434, 'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'status': 'FILLED', 'executedQty': 0.001, 'avgPrice': 25404.58, 'timestamp': '2026-04-21T13:11:14.414484'}
+2026-04-21 13:12:05,963 - INFO - REQUEST: BTCUSDT SELL LIMIT 0.001 30000.0
+2026-04-21 13:12:05,972 - INFO - RESPONSE: {'orderId': 5548859, 'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'status': 'FILLED', 'executedQty': 0.001, 'avgPrice': 30000.0, 'timestamp': '2026-04-21T13:12:05.963782'}
